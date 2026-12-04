@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T05:30+00:00",
+ "generated_utc": "2026-12-04T06:06+00:00",
  "nba_date": "20261203",
  "errors": [],
  "teams": [
@@ -2758,8 +2758,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 26.33,
-   "avg_last7": 0.0,
-   "avg_last15": 0.0,
+   "avg_last7": 0,
+   "avg_last15": 0,
    "gp_proxy_total": 79.0
   },
   {
@@ -3449,8 +3449,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 14.8,
-   "avg_last7": 0.0,
-   "avg_last15": 0.0,
+   "avg_last7": 0,
+   "avg_last15": 0,
    "gp_proxy_total": 74.0
   },
   {
@@ -3587,7 +3587,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 20.67,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 6.0,
    "gp_proxy_total": 310.0
   },
@@ -3619,8 +3619,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 18.83,
-   "avg_last7": 0.0,
-   "avg_last15": 0.0,
+   "avg_last7": 0,
+   "avg_last15": 0,
    "gp_proxy_total": 56.5
   },
   {
@@ -3650,7 +3650,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 18.22,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 17.88,
    "gp_proxy_total": 328.0
   },
@@ -4023,7 +4023,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 25.07,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 14.5,
    "gp_proxy_total": 351.0
   },
@@ -4038,8 +4038,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 19.44,
-   "avg_last7": 0.0,
-   "avg_last15": 0.0,
+   "avg_last7": 0,
+   "avg_last15": 0,
    "gp_proxy_total": 175.0
   },
   {
@@ -4131,7 +4131,7 @@
    "injury": "ACTIVE",
    "lineup_slot": "",
    "avg_fp_espn": 1.14,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 0.0,
    "gp_proxy_total": 8.0
   },
@@ -4471,7 +4471,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 18.36,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 19.1,
    "gp_proxy_total": 330.5
   },
@@ -4533,7 +4533,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 8.22,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 4.5,
    "gp_proxy_total": 74.0
   },
@@ -4703,8 +4703,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 12.75,
-   "avg_last7": 0.0,
-   "avg_last15": 0.0,
+   "avg_last7": 0,
+   "avg_last15": 0,
    "gp_proxy_total": 153.0
   },
   {
@@ -4764,7 +4764,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 20.3,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 7.25,
    "gp_proxy_total": 304.5
   },
@@ -4779,7 +4779,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 19.0,
-   "avg_last7": 0.0,
+   "avg_last7": 0,
    "avg_last15": 15.0,
    "gp_proxy_total": 323.0
   },
