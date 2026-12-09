@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T17:48+00:00",
+ "generated_utc": "2026-12-09T18:52+00:00",
  "nba_date": "20261209",
  "errors": [],
  "teams": [
@@ -3453,22 +3453,6 @@
    "gp_proxy_total": 401.0
   },
   {
-   "id": 5149077,
-   "name": "Kingston Flemings",
-   "pos": "SG",
-   "nba_team": "ATL",
-   "slots": [
-    "SG",
-    "PG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 18.45,
-   "avg_last7": 20.17,
-   "avg_last15": 15.17,
-   "gp_proxy_total": 350.5
-  },
-  {
    "id": 4278594,
    "name": "Naji Marshall",
    "pos": "SF",
@@ -3483,6 +3467,22 @@
    "avg_last7": 9.25,
    "avg_last15": 18.9,
    "gp_proxy_total": 440.5
+  },
+  {
+   "id": 5149077,
+   "name": "Kingston Flemings",
+   "pos": "SG",
+   "nba_team": "ATL",
+   "slots": [
+    "SG",
+    "PG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 18.45,
+   "avg_last7": 20.17,
+   "avg_last15": 15.17,
+   "gp_proxy_total": 350.5
   },
   {
    "id": 5041951,
@@ -3500,21 +3500,6 @@
    "gp_proxy_total": 475.5
   },
   {
-   "id": 4594326,
-   "name": "Kris Murray",
-   "pos": "PF",
-   "nba_team": "MEM",
-   "slots": [
-    "PF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 15.86,
-   "avg_last7": 19.17,
-   "avg_last15": 26.43,
-   "gp_proxy_total": 333.0
-  },
-  {
    "id": 2991070,
    "name": "Jerami Grant",
    "pos": "PF",
@@ -3528,6 +3513,21 @@
    "avg_last7": 0,
    "avg_last15": 0,
    "gp_proxy_total": 310.0
+  },
+  {
+   "id": 4594326,
+   "name": "Kris Murray",
+   "pos": "PF",
+   "nba_team": "MEM",
+   "slots": [
+    "PF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 15.86,
+   "avg_last7": 19.17,
+   "avg_last15": 26.43,
+   "gp_proxy_total": 333.0
   },
   {
    "id": 4432174,
