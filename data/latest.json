@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T20:42+00:00",
+ "generated_utc": "2026-12-11T21:53+00:00",
  "nba_date": "20261211",
  "errors": [],
  "teams": [
@@ -450,7 +450,7 @@
       "SF",
       "PF"
      ],
-     "injury": "ACTIVE",
+     "injury": "OUT",
      "lineup_slot": "SF",
      "avg_fp_espn": 24.89,
      "avg_last7": 8.0,
@@ -3266,22 +3266,6 @@
    "gp_proxy_total": 290.0
   },
   {
-   "id": 5112087,
-   "name": "Jaylen Wells",
-   "pos": "SF",
-   "nba_team": "MEM",
-   "slots": [
-    "SG",
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 21.62,
-   "avg_last7": 13.25,
-   "avg_last15": 19.25,
-   "gp_proxy_total": 540.5
-  },
-  {
    "id": 5107173,
    "name": "Danny Wolf",
    "pos": "PF",
@@ -3296,6 +3280,22 @@
    "avg_last7": 55.0,
    "avg_last15": 28.33,
    "gp_proxy_total": 423.0
+  },
+  {
+   "id": 5112087,
+   "name": "Jaylen Wells",
+   "pos": "SF",
+   "nba_team": "MEM",
+   "slots": [
+    "SG",
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 21.62,
+   "avg_last7": 13.25,
+   "avg_last15": 19.25,
+   "gp_proxy_total": 540.5
   },
   {
    "id": 4432847,
@@ -3571,7 +3571,7 @@
     "SG",
     "SF"
    ],
-   "injury": "ACTIVE",
+   "injury": "DAY_TO_DAY",
    "lineup_slot": "",
    "avg_fp_espn": 24.12,
    "avg_last7": 30.5,
