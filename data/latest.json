@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T20:41+00:00",
+ "generated_utc": "2026-12-14T22:24+00:00",
  "nba_date": "20261214",
  "errors": [],
  "teams": [
@@ -19,8 +19,8 @@
      "injury": "OUT",
      "lineup_slot": "G",
      "avg_fp_espn": 48.67,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 730.0
     },
     {
@@ -67,8 +67,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 45.75,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 91.5
     },
     {
@@ -115,8 +115,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 26.75,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 107.0
     },
     {
@@ -295,8 +295,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 41.25,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 82.5
     },
     {
@@ -327,8 +327,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 41.33,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 124.0
     },
     {
@@ -630,7 +630,7 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 36.39,
-     "avg_last7": 0.0,
+     "avg_last7": 0,
      "avg_last15": 23.5,
      "gp_proxy_total": 691.5
     },
@@ -747,8 +747,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 52.0,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 208.0
     },
     {
@@ -906,8 +906,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 29.07,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 407.0
     },
     {
@@ -954,7 +954,7 @@
      "injury": "OUT",
      "lineup_slot": "C",
      "avg_fp_espn": 32.81,
-     "avg_last7": 0.0,
+     "avg_last7": 0,
      "avg_last15": 30.17,
      "gp_proxy_total": 689.0
     },
@@ -1041,8 +1041,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 38.69,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 619.0
     },
     {
@@ -1118,7 +1118,7 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 30.59,
-     "avg_last7": 0.0,
+     "avg_last7": 0,
      "avg_last15": 24.67,
      "gp_proxy_total": 673.0
     },
@@ -1263,8 +1263,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 34.5,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 69.0
     },
     {
@@ -1473,7 +1473,7 @@
      "injury": "OUT",
      "lineup_slot": "PG",
      "avg_fp_espn": 60.45,
-     "avg_last7": 0.0,
+     "avg_last7": 0,
      "avg_last15": 63.38,
      "gp_proxy_total": 1269.5
     },
@@ -1728,10 +1728,10 @@
       "PG"
      ],
      "injury": "OUT",
-     "lineup_slot": "IR",
+     "lineup_slot": "PG",
      "avg_fp_espn": 34.5,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 655.5
     },
     {
@@ -1760,8 +1760,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 39.22,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 627.5
     },
     {
@@ -1914,7 +1914,7 @@
       "SG"
      ],
      "injury": "OUT",
-     "lineup_slot": "PG",
+     "lineup_slot": "IR",
      "avg_fp_espn": 26.73,
      "avg_last7": 34.5,
      "avg_last15": 31.3,
@@ -2259,8 +2259,8 @@
      "injury": "OUT",
      "lineup_slot": "BE",
      "avg_fp_espn": -2.0,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": -2.0
     },
     {
@@ -2290,8 +2290,8 @@
      "injury": "OUT",
      "lineup_slot": "PG",
      "avg_fp_espn": 31.64,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 569.5
     },
     {
@@ -2305,8 +2305,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 35.05,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 350.5
     },
     {
@@ -2383,8 +2383,8 @@
      "injury": "OUT",
      "lineup_slot": "IR",
      "avg_fp_espn": 28.55,
-     "avg_last7": 0.0,
-     "avg_last15": 0.0,
+     "avg_last7": 0,
+     "avg_last15": 0,
      "gp_proxy_total": 542.5
     },
     {
@@ -2547,7 +2547,7 @@
     "injury": "OUT",
     "lineup_slot": "IR",
     "avg_fp_espn": 36.39,
-    "avg_last7": 0.0,
+    "avg_last7": 0,
     "avg_last15": 23.5,
     "gp_proxy_total": 691.5
    },
@@ -3012,22 +3012,6 @@
    "gp_proxy_total": 376.0
   },
   {
-   "id": 5107173,
-   "name": "Danny Wolf",
-   "pos": "PF",
-   "nba_team": "BKN",
-   "slots": [
-    "PF",
-    "C"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 23.11,
-   "avg_last7": 42.0,
-   "avg_last15": 35.4,
-   "gp_proxy_total": 439.0
-  },
-  {
    "id": 4277811,
    "name": "Collin Sexton",
    "pos": "SG",
@@ -3044,20 +3028,20 @@
    "gp_proxy_total": 394.5
   },
   {
-   "id": 4277956,
-   "name": "Jordan Poole",
-   "pos": "SG",
+   "id": 5107173,
+   "name": "Danny Wolf",
+   "pos": "PF",
    "nba_team": "BKN",
    "slots": [
-    "PG",
-    "SG"
+    "PF",
+    "C"
    ],
    "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 21.55,
-   "avg_last7": 16.67,
-   "avg_last15": 16.25,
-   "gp_proxy_total": 431.0
+   "avg_fp_espn": 23.11,
+   "avg_last7": 42.0,
+   "avg_last15": 35.4,
+   "gp_proxy_total": 439.0
   },
   {
    "id": 3135045,
@@ -3074,6 +3058,22 @@
    "avg_last7": 25.5,
    "avg_last15": 24.8,
    "gp_proxy_total": 501.0
+  },
+  {
+   "id": 4277956,
+   "name": "Jordan Poole",
+   "pos": "SG",
+   "nba_team": "BKN",
+   "slots": [
+    "PG",
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 21.55,
+   "avg_last7": 16.67,
+   "avg_last15": 16.25,
+   "gp_proxy_total": 431.0
   },
   {
    "id": 4433192,
@@ -3218,22 +3218,6 @@
    "gp_proxy_total": 572.5
   },
   {
-   "id": 4351851,
-   "name": "Anfernee Simons",
-   "pos": "SG",
-   "nba_team": "PHL",
-   "slots": [
-    "PG",
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 15.98,
-   "avg_last7": 10.5,
-   "avg_last15": 7.6,
-   "gp_proxy_total": 415.5
-  },
-  {
    "id": 5105839,
    "name": "Brice Sensabaugh",
    "pos": "SF",
@@ -3248,6 +3232,22 @@
    "avg_last7": 38.5,
    "avg_last15": 32.5,
    "gp_proxy_total": 583.0
+  },
+  {
+   "id": 4351851,
+   "name": "Anfernee Simons",
+   "pos": "SG",
+   "nba_team": "PHL",
+   "slots": [
+    "PG",
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 15.98,
+   "avg_last7": 10.5,
+   "avg_last15": 7.6,
+   "gp_proxy_total": 415.5
   },
   {
    "id": 4431679,
@@ -3329,6 +3329,21 @@
    "gp_proxy_total": 405.0
   },
   {
+   "id": 4684272,
+   "name": "Ja'Kobe Walter",
+   "pos": "SG",
+   "nba_team": "TOR",
+   "slots": [
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 23.69,
+   "avg_last7": 20.17,
+   "avg_last15": 20.67,
+   "gp_proxy_total": 568.5
+  },
+  {
    "id": 2990984,
    "name": "Buddy Hield",
    "pos": "SG",
@@ -3343,21 +3358,6 @@
    "avg_last7": 22.17,
    "avg_last15": 22.5,
    "gp_proxy_total": 512.0
-  },
-  {
-   "id": 4684272,
-   "name": "Ja'Kobe Walter",
-   "pos": "SG",
-   "nba_team": "TOR",
-   "slots": [
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 23.69,
-   "avg_last7": 20.17,
-   "avg_last15": 20.67,
-   "gp_proxy_total": 568.5
   },
   {
    "id": 4431785,
@@ -3594,21 +3594,6 @@
    "gp_proxy_total": 0.0
   },
   {
-   "id": 5041951,
-   "name": "Meleek Thomas",
-   "pos": "SG",
-   "nba_team": "CLE",
-   "slots": [
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 24.6,
-   "avg_last7": 16.5,
-   "avg_last15": 21.5,
-   "gp_proxy_total": 492.0
-  },
-  {
    "id": 3907498,
    "name": "Matisse Thybulle",
    "pos": "SF",
@@ -3622,6 +3607,21 @@
    "avg_last7": 36.0,
    "avg_last15": 20.4,
    "gp_proxy_total": 574.5
+  },
+  {
+   "id": 5041951,
+   "name": "Meleek Thomas",
+   "pos": "SG",
+   "nba_team": "CLE",
+   "slots": [
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 24.6,
+   "avg_last7": 16.5,
+   "avg_last15": 21.5,
+   "gp_proxy_total": 492.0
   },
   {
    "id": 4683692,
@@ -3703,21 +3703,6 @@
    "gp_proxy_total": 0.0
   },
   {
-   "id": 4278355,
-   "name": "Obi Toppin",
-   "pos": "PF",
-   "nba_team": "IND",
-   "slots": [
-    "PF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 20.16,
-   "avg_last7": 26.67,
-   "avg_last15": 22.5,
-   "gp_proxy_total": 443.5
-  },
-  {
    "id": 4601025,
    "name": "Pelle Larsson",
    "pos": "SG",
@@ -3732,6 +3717,21 @@
    "avg_last7": 30.5,
    "avg_last15": 22.3,
    "gp_proxy_total": 482.5
+  },
+  {
+   "id": 4278355,
+   "name": "Obi Toppin",
+   "pos": "PF",
+   "nba_team": "IND",
+   "slots": [
+    "PF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 20.16,
+   "avg_last7": 26.67,
+   "avg_last15": 22.5,
+   "gp_proxy_total": 443.5
   },
   {
    "id": 6585,
@@ -4012,21 +4012,6 @@
    "gp_proxy_total": 369.0
   },
   {
-   "id": 4898371,
-   "name": "Maxime Raynaud",
-   "pos": "C",
-   "nba_team": "SAC",
-   "slots": [
-    "C"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 21.75,
-   "avg_last7": 31.5,
-   "avg_last15": 21.75,
-   "gp_proxy_total": 87.0
-  },
-  {
    "id": 4065804,
    "name": "Sam Hauser",
    "pos": "SF",
@@ -4041,6 +4026,21 @@
    "avg_last7": 24.0,
    "avg_last15": 18.08,
    "gp_proxy_total": 456.0
+  },
+  {
+   "id": 4898371,
+   "name": "Maxime Raynaud",
+   "pos": "C",
+   "nba_team": "SAC",
+   "slots": [
+    "C"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 21.75,
+   "avg_last7": 31.5,
+   "avg_last15": 21.75,
+   "gp_proxy_total": 87.0
   },
   {
    "id": 4873153,
@@ -4098,27 +4098,12 @@
     "PG",
     "SG"
    ],
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 1.14,
    "avg_last7": 0,
    "avg_last15": 0,
    "gp_proxy_total": 8.0
-  },
-  {
-   "id": 3133626,
-   "name": "Kenrich Williams",
-   "pos": "SF",
-   "nba_team": "OKC",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 21.18,
-   "avg_last7": 16.25,
-   "avg_last15": 18.9,
-   "gp_proxy_total": 529.5
   },
   {
    "id": 2528210,
@@ -4135,6 +4120,21 @@
    "avg_last7": 0,
    "avg_last15": -2.0,
    "gp_proxy_total": 79.5
+  },
+  {
+   "id": 3133626,
+   "name": "Kenrich Williams",
+   "pos": "SF",
+   "nba_team": "OKC",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 21.18,
+   "avg_last7": 16.25,
+   "avg_last15": 18.9,
+   "gp_proxy_total": 529.5
   },
   {
    "id": 4433137,
@@ -4662,21 +4662,6 @@
    "gp_proxy_total": 339.5
   },
   {
-   "id": 5214640,
-   "name": "Kasparas Jakucionis",
-   "pos": "PG",
-   "nba_team": "MIL",
-   "slots": [
-    "PG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 17.76,
-   "avg_last7": 0,
-   "avg_last15": 7.0,
-   "gp_proxy_total": 337.5
-  },
-  {
    "id": 4066757,
    "name": "Sam Merrill",
    "pos": "SG",
@@ -4692,19 +4677,19 @@
    "gp_proxy_total": 397.5
   },
   {
-   "id": 5105550,
-   "name": "GG Jackson",
-   "pos": "PF",
-   "nba_team": "MEM",
+   "id": 5214640,
+   "name": "Kasparas Jakucionis",
+   "pos": "PG",
+   "nba_team": "MIL",
    "slots": [
-    "PF"
+    "PG"
    ],
-   "injury": "OUT",
+   "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 12.75,
+   "avg_fp_espn": 17.76,
    "avg_last7": 0,
-   "avg_last15": 0,
-   "gp_proxy_total": 153.0
+   "avg_last15": 7.0,
+   "gp_proxy_total": 337.5
   },
   {
    "id": 4277869,
@@ -4720,6 +4705,21 @@
    "avg_last7": 4.0,
    "avg_last15": 6.5,
    "gp_proxy_total": 186.0
+  },
+  {
+   "id": 5105550,
+   "name": "GG Jackson",
+   "pos": "PF",
+   "nba_team": "MEM",
+   "slots": [
+    "PF"
+   ],
+   "injury": "OUT",
+   "lineup_slot": "",
+   "avg_fp_espn": 12.75,
+   "avg_last7": 0,
+   "avg_last15": 0,
+   "gp_proxy_total": 153.0
   },
   {
    "id": 5061568,
@@ -4814,21 +4814,6 @@
    "gp_proxy_total": 362.5
   },
   {
-   "id": 3064560,
-   "name": "Luke Kornet",
-   "pos": "C",
-   "nba_team": "SAS",
-   "slots": [
-    "C"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 14.48,
-   "avg_last7": 2.0,
-   "avg_last15": 10.0,
-   "gp_proxy_total": 362.0
-  },
-  {
    "id": 3136196,
    "name": "Trey Lyles",
    "pos": "PF",
@@ -4842,6 +4827,21 @@
    "avg_last7": 23.5,
    "avg_last15": 23.92,
    "gp_proxy_total": 467.0
+  },
+  {
+   "id": 3064560,
+   "name": "Luke Kornet",
+   "pos": "C",
+   "nba_team": "SAS",
+   "slots": [
+    "C"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 14.48,
+   "avg_last7": 2.0,
+   "avg_last15": 10.0,
+   "gp_proxy_total": 362.0
   },
   {
    "id": 3913174,
@@ -4859,19 +4859,19 @@
    "gp_proxy_total": 296.0
   },
   {
-   "id": 3912848,
-   "name": "Dean Wade",
-   "pos": "PF",
-   "nba_team": "PHL",
+   "id": 4432181,
+   "name": "Julian Strawther",
+   "pos": "SF",
+   "nba_team": "DEN",
    "slots": [
-    "PF"
+    "SF"
    ],
-   "injury": "OUT",
+   "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 20.3,
-   "avg_last7": 0,
-   "avg_last15": 0,
-   "gp_proxy_total": 304.5
+   "avg_fp_espn": 19.29,
+   "avg_last7": 29.25,
+   "avg_last15": 20.5,
+   "gp_proxy_total": 135.0
   },
   {
    "id": 5107157,
@@ -4889,19 +4889,35 @@
    "gp_proxy_total": 365.5
   },
   {
-   "id": 4432181,
-   "name": "Julian Strawther",
-   "pos": "SF",
-   "nba_team": "DEN",
+   "id": 3912848,
+   "name": "Dean Wade",
+   "pos": "PF",
+   "nba_team": "PHL",
    "slots": [
-    "SF"
+    "PF"
+   ],
+   "injury": "OUT",
+   "lineup_slot": "",
+   "avg_fp_espn": 20.3,
+   "avg_last7": 0,
+   "avg_last15": 0,
+   "gp_proxy_total": 304.5
+  },
+  {
+   "id": 4873090,
+   "name": "Labaron Philon Jr.",
+   "pos": "PG",
+   "nba_team": "PHL",
+   "slots": [
+    "PG",
+    "SG"
    ],
    "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 19.29,
-   "avg_last7": 29.25,
-   "avg_last15": 20.5,
-   "gp_proxy_total": 135.0
+   "avg_fp_espn": 5.74,
+   "avg_last7": 10.0,
+   "avg_last15": 9.5,
+   "gp_proxy_total": 109.0
   },
   {
    "id": 4683771,
@@ -4949,22 +4965,6 @@
    "avg_last7": 12.33,
    "avg_last15": 15.2,
    "gp_proxy_total": 297.0
-  },
-  {
-   "id": 4873090,
-   "name": "Labaron Philon Jr.",
-   "pos": "PG",
-   "nba_team": "PHL",
-   "slots": [
-    "PG",
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 5.74,
-   "avg_last7": 10.0,
-   "avg_last15": 9.5,
-   "gp_proxy_total": 109.0
   },
   {
    "id": 3904625,
