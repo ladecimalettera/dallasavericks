@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T10:53+00:00",
+ "generated_utc": "2026-12-17T11:37+00:00",
  "nba_date": "20261216",
  "errors": [],
  "teams": [
@@ -3422,22 +3422,6 @@
    "gp_proxy_total": 266.0
   },
   {
-   "id": 4431785,
-   "name": "Scotty Pippen Jr.",
-   "pos": "PG",
-   "nba_team": "MEM",
-   "slots": [
-    "PG",
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 13.28,
-   "avg_last7": 10.33,
-   "avg_last15": 11.38,
-   "gp_proxy_total": 119.5
-  },
-  {
    "id": 5254165,
    "name": "Keaton Wagler",
    "pos": "PG",
@@ -3452,6 +3436,22 @@
    "avg_last7": 17.83,
    "avg_last15": 20.5,
    "gp_proxy_total": 454.5
+  },
+  {
+   "id": 4431785,
+   "name": "Scotty Pippen Jr.",
+   "pos": "PG",
+   "nba_team": "MEM",
+   "slots": [
+    "PG",
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 13.28,
+   "avg_last7": 10.33,
+   "avg_last15": 11.38,
+   "gp_proxy_total": 119.5
   },
   {
    "id": 4395723,
