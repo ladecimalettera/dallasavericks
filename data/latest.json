@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T11:21+00:00",
+ "generated_utc": "2026-12-23T12:13+00:00",
  "nba_date": "20261222",
  "errors": [],
  "teams": [
@@ -3375,6 +3375,21 @@
    "gp_proxy_total": 507.5
   },
   {
+   "id": 4397886,
+   "name": "Charles Bassey",
+   "pos": "C",
+   "nba_team": "GSW",
+   "slots": [
+    "C"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 25.96,
+   "avg_last7": 32.62,
+   "avg_last15": 28.14,
+   "gp_proxy_total": 701.0
+  },
+  {
    "id": 5105839,
    "name": "Brice Sensabaugh",
    "pos": "SF",
@@ -3389,21 +3404,6 @@
    "avg_last7": 25.33,
    "avg_last15": 27.5,
    "gp_proxy_total": 671.0
-  },
-  {
-   "id": 4397886,
-   "name": "Charles Bassey",
-   "pos": "C",
-   "nba_team": "GSW",
-   "slots": [
-    "C"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 25.96,
-   "avg_last7": 32.62,
-   "avg_last15": 28.14,
-   "gp_proxy_total": 701.0
   },
   {
    "id": 4592691,
@@ -3563,21 +3563,6 @@
    "gp_proxy_total": 421.5
   },
   {
-   "id": 5241364,
-   "name": "Bennett Stirtz",
-   "pos": "PG",
-   "nba_team": "OKC",
-   "slots": [
-    "PG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 18.41,
-   "avg_last7": 20.38,
-   "avg_last15": 23.25,
-   "gp_proxy_total": 534.0
-  },
-  {
    "id": 4066436,
    "name": "De'Anthony Melton",
    "pos": "PG",
@@ -3592,6 +3577,21 @@
    "avg_last7": 0,
    "avg_last15": 34.25,
    "gp_proxy_total": 632.0
+  },
+  {
+   "id": 5241364,
+   "name": "Bennett Stirtz",
+   "pos": "PG",
+   "nba_team": "OKC",
+   "slots": [
+    "PG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 18.41,
+   "avg_last7": 20.38,
+   "avg_last15": 23.25,
+   "gp_proxy_total": 534.0
   },
   {
    "id": 4278355,
@@ -4231,6 +4231,21 @@
    "gp_proxy_total": 396.0
   },
   {
+   "id": 4997536,
+   "name": "Gui Santos",
+   "pos": "SF",
+   "nba_team": "GSW",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 19.08,
+   "avg_last7": 22.38,
+   "avg_last15": 20.86,
+   "gp_proxy_total": 496.0
+  },
+  {
    "id": 4433137,
    "name": "Ziaire Williams",
    "pos": "SF",
@@ -4245,21 +4260,6 @@
    "avg_last7": 15.25,
    "avg_last15": 13.92,
    "gp_proxy_total": 516.0
-  },
-  {
-   "id": 4997536,
-   "name": "Gui Santos",
-   "pos": "SF",
-   "nba_team": "GSW",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 19.08,
-   "avg_last7": 22.38,
-   "avg_last15": 20.86,
-   "gp_proxy_total": 496.0
   },
   {
    "id": 4431893,
@@ -4385,21 +4385,6 @@
    "gp_proxy_total": 427.0
   },
   {
-   "id": 5149115,
-   "name": "Allen Graves",
-   "pos": "SF",
-   "nba_team": "TOR",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 17.88,
-   "avg_last7": 16.5,
-   "avg_last15": 12.21,
-   "gp_proxy_total": 518.5
-  },
-  {
    "id": 4683747,
    "name": "Jaylon Tyson",
    "pos": "SG",
@@ -4414,6 +4399,21 @@
    "avg_last7": 0.0,
    "avg_last15": 5.17,
    "gp_proxy_total": 240.0
+  },
+  {
+   "id": 5149115,
+   "name": "Allen Graves",
+   "pos": "SF",
+   "nba_team": "TOR",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 17.88,
+   "avg_last7": 16.5,
+   "avg_last15": 12.21,
+   "gp_proxy_total": 518.5
   },
   {
    "id": 4997526,
@@ -4925,21 +4925,6 @@
    "gp_proxy_total": 228.5
   },
   {
-   "id": 5060701,
-   "name": "Christian Anderson",
-   "pos": "PG",
-   "nba_team": "CHA",
-   "slots": [
-    "PG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 15.67,
-   "avg_last7": 16.5,
-   "avg_last15": 17.36,
-   "gp_proxy_total": 423.0
-  },
-  {
    "id": 4873090,
    "name": "Labaron Philon Jr.",
    "pos": "PG",
@@ -4969,6 +4954,21 @@
    "avg_last7": 12.5,
    "avg_last15": 13.17,
    "gp_proxy_total": 362.5
+  },
+  {
+   "id": 5060701,
+   "name": "Christian Anderson",
+   "pos": "PG",
+   "nba_team": "CHA",
+   "slots": [
+    "PG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 15.67,
+   "avg_last7": 16.5,
+   "avg_last15": 17.36,
+   "gp_proxy_total": 423.0
   },
   {
    "id": 3904625,
