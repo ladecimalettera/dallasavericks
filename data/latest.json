@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T11:21+00:00",
+ "generated_utc": "2026-12-24T12:21+00:00",
  "nba_date": "20261223",
  "errors": [],
  "teams": [
@@ -2777,21 +2777,6 @@
    "gp_proxy_total": 515.5
   },
   {
-   "id": 3064290,
-   "name": "Aaron Gordon",
-   "pos": "PF",
-   "nba_team": "LAC",
-   "slots": [
-    "PF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 23.9,
-   "avg_last7": 22.25,
-   "avg_last15": 22.9,
-   "gp_proxy_total": 597.5
-  },
-  {
    "id": 4397014,
    "name": "Quentin Grimes",
    "pos": "SG",
@@ -2806,6 +2791,21 @@
    "avg_last7": 18.62,
    "avg_last15": 24.36,
    "gp_proxy_total": 650.5
+  },
+  {
+   "id": 3064290,
+   "name": "Aaron Gordon",
+   "pos": "PF",
+   "nba_team": "LAC",
+   "slots": [
+    "PF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 23.9,
+   "avg_last7": 22.25,
+   "avg_last15": 22.9,
+   "gp_proxy_total": 597.5
   },
   {
    "id": 4593803,
@@ -4787,22 +4787,6 @@
    "gp_proxy_total": 314.0
   },
   {
-   "id": 4277843,
-   "name": "Gary Trent Jr.",
-   "pos": "SG",
-   "nba_team": "MIL",
-   "slots": [
-    "SG",
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 11.82,
-   "avg_last7": 23.83,
-   "avg_last15": 22.38,
-   "gp_proxy_total": 165.5
-  },
-  {
    "id": 4432181,
    "name": "Julian Strawther",
    "pos": "SF",
@@ -4833,20 +4817,20 @@
    "gp_proxy_total": 481.5
   },
   {
-   "id": 4683771,
-   "name": "Ronald Holland II",
-   "pos": "SF",
-   "nba_team": "DET",
+   "id": 4277843,
+   "name": "Gary Trent Jr.",
+   "pos": "SG",
+   "nba_team": "MIL",
    "slots": [
-    "SF",
-    "PF"
+    "SG",
+    "SF"
    ],
    "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 17.37,
-   "avg_last7": 15.88,
-   "avg_last15": 18.38,
-   "gp_proxy_total": 469.0
+   "avg_fp_espn": 11.82,
+   "avg_last7": 23.83,
+   "avg_last15": 22.38,
+   "gp_proxy_total": 165.5
   },
   {
    "id": 3912848,
@@ -4862,6 +4846,22 @@
    "avg_last7": 19.17,
    "avg_last15": 19.17,
    "gp_proxy_total": 362.0
+  },
+  {
+   "id": 4683771,
+   "name": "Ronald Holland II",
+   "pos": "SF",
+   "nba_team": "DET",
+   "slots": [
+    "SF",
+    "PF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 17.37,
+   "avg_last7": 15.88,
+   "avg_last15": 18.38,
+   "gp_proxy_total": 469.0
   },
   {
    "id": 4712896,
@@ -4971,19 +4971,20 @@
    "gp_proxy_total": 386.0
   },
   {
-   "id": 3907387,
-   "name": "Ben Simmons",
-   "pos": "PG",
-   "nba_team": "SAC",
+   "id": 4277848,
+   "name": "Marvin Bagley III",
+   "pos": "PF",
+   "nba_team": "DEN",
    "slots": [
-    "PG"
+    "PF",
+    "C"
    ],
-   "injury": "OUT",
+   "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 0.0,
-   "avg_last7": 0.0,
-   "avg_last15": 0.0,
-   "gp_proxy_total": 0.0
+   "avg_fp_espn": 15.32,
+   "avg_last7": 14.12,
+   "avg_last15": 17.07,
+   "gp_proxy_total": 429.0
   }
  ],
  "games": [
