@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T12:56+00:00",
+ "generated_utc": "2026-12-28T14:08+00:00",
  "nba_date": "20261227",
  "errors": [],
  "teams": [
@@ -2693,8 +2693,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 27.77,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 666.5
   },
   {
@@ -2864,8 +2864,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 26.33,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 79.0
   },
   {
@@ -2928,7 +2928,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 32.02,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 28.83,
    "gp_proxy_total": 800.5
   },
@@ -3008,7 +3008,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 24.67,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 11.0,
    "gp_proxy_total": 641.5
   },
@@ -3526,8 +3526,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 20.4,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 510.0
   },
   {
@@ -3595,6 +3595,21 @@
    "gp_proxy_total": 681.0
   },
   {
+   "id": 4397886,
+   "name": "Charles Bassey",
+   "pos": "C",
+   "nba_team": "GSW",
+   "slots": [
+    "C"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 24.55,
+   "avg_last7": 18.75,
+   "avg_last15": 21.75,
+   "gp_proxy_total": 736.5
+  },
+  {
    "id": 4601025,
    "name": "Pelle Larsson",
    "pos": "SG",
@@ -3627,21 +3642,6 @@
    "gp_proxy_total": 367.0
   },
   {
-   "id": 4397886,
-   "name": "Charles Bassey",
-   "pos": "C",
-   "nba_team": "GSW",
-   "slots": [
-    "C"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 24.55,
-   "avg_last7": 18.75,
-   "avg_last15": 21.75,
-   "gp_proxy_total": 736.5
-  },
-  {
    "id": 4066436,
    "name": "De'Anthony Melton",
    "pos": "PG",
@@ -3653,7 +3653,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 26.33,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 44.5,
    "gp_proxy_total": 632.0
   },
@@ -3685,8 +3685,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 18.83,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 56.5
   },
   {
@@ -3701,8 +3701,8 @@
    "injury": "ACTIVE",
    "lineup_slot": "",
    "avg_fp_espn": 8.38,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 109.0
   },
   {
@@ -3949,6 +3949,21 @@
    "gp_proxy_total": 587.5
   },
   {
+   "id": 4432181,
+   "name": "Julian Strawther",
+   "pos": "SF",
+   "nba_team": "DEN",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 20.71,
+   "avg_last7": 29.25,
+   "avg_last15": 22.14,
+   "gp_proxy_total": 290.0
+  },
+  {
    "id": 4278580,
    "name": "Sandro Mamukelashvili",
    "pos": "C",
@@ -3963,21 +3978,6 @@
    "avg_last7": 14.75,
    "avg_last15": 12.44,
    "gp_proxy_total": 602.0
-  },
-  {
-   "id": 4432181,
-   "name": "Julian Strawther",
-   "pos": "SF",
-   "nba_team": "DEN",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 20.71,
-   "avg_last7": 29.25,
-   "avg_last15": 22.14,
-   "gp_proxy_total": 290.0
   },
   {
    "id": 4277919,
@@ -4022,7 +4022,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 23.31,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 16.12,
    "gp_proxy_total": 606.0
   },
@@ -4224,8 +4224,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 25.07,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 351.0
   },
   {
@@ -4301,7 +4301,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 23.28,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 6.0,
    "gp_proxy_total": 582.0
   },
@@ -4395,7 +4395,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 17.08,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 21.75,
    "gp_proxy_total": 427.0
   },
@@ -4411,7 +4411,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 14.12,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": -1.5,
    "gp_proxy_total": 240.0
   },
@@ -4478,6 +4478,21 @@
    "gp_proxy_total": 627.5
   },
   {
+   "id": 4432582,
+   "name": "Max Christie",
+   "pos": "SG",
+   "nba_team": "DAL",
+   "slots": [
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 12.8,
+   "avg_last7": 23.17,
+   "avg_last15": 12.86,
+   "gp_proxy_total": 345.5
+  },
+  {
    "id": 2990992,
    "name": "Marcus Smart",
    "pos": "SG",
@@ -4492,21 +4507,6 @@
    "avg_last7": 19.75,
    "avg_last15": 20.71,
    "gp_proxy_total": 414.5
-  },
-  {
-   "id": 4432582,
-   "name": "Max Christie",
-   "pos": "SG",
-   "nba_team": "DAL",
-   "slots": [
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 12.8,
-   "avg_last7": 23.17,
-   "avg_last15": 12.86,
-   "gp_proxy_total": 345.5
   },
   {
    "id": 4997528,
@@ -4596,7 +4596,7 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 8.71,
-   "avg_last7": 0,
+   "avg_last7": 0.0,
    "avg_last15": 10.17,
    "gp_proxy_total": 104.5
   },
@@ -4679,21 +4679,6 @@
    "gp_proxy_total": 287.5
   },
   {
-   "id": 5149115,
-   "name": "Allen Graves",
-   "pos": "SF",
-   "nba_team": "TOR",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 17.71,
-   "avg_last7": 12.0,
-   "avg_last15": 13.38,
-   "gp_proxy_total": 549.0
-  },
-  {
    "id": 4997526,
    "name": "Ousmane Dieng",
    "pos": "SF",
@@ -4709,6 +4694,21 @@
    "gp_proxy_total": 370.0
   },
   {
+   "id": 5149115,
+   "name": "Allen Graves",
+   "pos": "SF",
+   "nba_team": "TOR",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 17.71,
+   "avg_last7": 12.0,
+   "avg_last15": 13.38,
+   "gp_proxy_total": 549.0
+  },
+  {
    "id": 4592829,
    "name": "Quenton Jackson",
    "pos": "PG",
@@ -4720,8 +4720,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 23.19,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 487.0
   },
   {
@@ -4765,8 +4765,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 12.75,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 153.0
   },
   {
@@ -4811,8 +4811,8 @@
    "injury": "OUT",
    "lineup_slot": "",
    "avg_fp_espn": 14.95,
-   "avg_last7": 0,
-   "avg_last15": 0,
+   "avg_last7": 0.0,
+   "avg_last15": 0.0,
    "gp_proxy_total": 314.0
   },
   {
