@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-02T11:17+00:00",
+ "generated_utc": "2027-01-02T12:07+00:00",
  "nba_date": "20270101",
  "errors": [],
  "teams": [
@@ -3093,21 +3093,6 @@
    "gp_proxy_total": 56.5
   },
   {
-   "id": 4592492,
-   "name": "Bones Hyland",
-   "pos": "PG",
-   "nba_team": "MIN",
-   "slots": [
-    "PG"
-   ],
-   "injury": "OUT",
-   "lineup_slot": "",
-   "avg_fp_espn": 25.9,
-   "avg_last7": 0,
-   "avg_last15": 24.75,
-   "gp_proxy_total": 751.0
-  },
-  {
    "id": 3138196,
    "name": "Cameron Johnson",
    "pos": "SF",
@@ -3122,6 +3107,21 @@
    "avg_last7": 19.33,
    "avg_last15": 25.57,
    "gp_proxy_total": 737.5
+  },
+  {
+   "id": 4592492,
+   "name": "Bones Hyland",
+   "pos": "PG",
+   "nba_team": "MIN",
+   "slots": [
+    "PG"
+   ],
+   "injury": "OUT",
+   "lineup_slot": "",
+   "avg_fp_espn": 25.9,
+   "avg_last7": 0,
+   "avg_last15": 24.75,
+   "gp_proxy_total": 751.0
   },
   {
    "id": 2991350,
@@ -3625,22 +3625,6 @@
    "gp_proxy_total": 742.5
   },
   {
-   "id": 4683692,
-   "name": "Cason Wallace",
-   "pos": "SG",
-   "nba_team": "OKC",
-   "slots": [
-    "PG",
-    "SG"
-   ],
-   "injury": "OUT",
-   "lineup_slot": "",
-   "avg_fp_espn": 18.83,
-   "avg_last7": 0,
-   "avg_last15": 0,
-   "gp_proxy_total": 56.5
-  },
-  {
    "id": 5107173,
    "name": "Danny Wolf",
    "pos": "PF",
@@ -3655,6 +3639,22 @@
    "avg_last7": 24.5,
    "avg_last15": 22.25,
    "gp_proxy_total": 638.0
+  },
+  {
+   "id": 4683692,
+   "name": "Cason Wallace",
+   "pos": "SG",
+   "nba_team": "OKC",
+   "slots": [
+    "PG",
+    "SG"
+   ],
+   "injury": "OUT",
+   "lineup_slot": "",
+   "avg_fp_espn": 18.83,
+   "avg_last7": 0,
+   "avg_last15": 0,
+   "gp_proxy_total": 56.5
   },
   {
    "id": 5112087,
@@ -3826,21 +3826,6 @@
    "gp_proxy_total": 625.0
   },
   {
-   "id": 4065778,
-   "name": "Max Strus",
-   "pos": "SF",
-   "nba_team": "LAC",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 21.02,
-   "avg_last7": 23.7,
-   "avg_last15": 26.0,
-   "gp_proxy_total": 588.5
-  },
-  {
    "id": 4397040,
    "name": "Brandon Williams",
    "pos": "PG",
@@ -3855,6 +3840,21 @@
    "avg_last7": 28.83,
    "avg_last15": 23.56,
    "gp_proxy_total": 538.5
+  },
+  {
+   "id": 4065778,
+   "name": "Max Strus",
+   "pos": "SF",
+   "nba_team": "LAC",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 21.02,
+   "avg_last7": 23.7,
+   "avg_last15": 26.0,
+   "gp_proxy_total": 588.5
   },
   {
    "id": 4397020,
@@ -4091,19 +4091,19 @@
    "gp_proxy_total": 209.5
   },
   {
-   "id": 5061568,
-   "name": "Carter Bryant",
+   "id": 3133626,
+   "name": "Kenrich Williams",
    "pos": "SF",
-   "nba_team": "SAS",
+   "nba_team": "OKC",
    "slots": [
     "SF"
    ],
    "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 14.67,
-   "avg_last7": 29.12,
-   "avg_last15": 26.78,
-   "gp_proxy_total": 528.0
+   "avg_fp_espn": 21.47,
+   "avg_last7": 20.33,
+   "avg_last15": 23.31,
+   "gp_proxy_total": 730.0
   },
   {
    "id": 4593841,
@@ -4122,19 +4122,19 @@
    "gp_proxy_total": 613.0
   },
   {
-   "id": 3133626,
-   "name": "Kenrich Williams",
+   "id": 5061568,
+   "name": "Carter Bryant",
    "pos": "SF",
-   "nba_team": "OKC",
+   "nba_team": "SAS",
    "slots": [
     "SF"
    ],
    "injury": "ACTIVE",
    "lineup_slot": "",
-   "avg_fp_espn": 21.47,
-   "avg_last7": 20.33,
-   "avg_last15": 23.31,
-   "gp_proxy_total": 730.0
+   "avg_fp_espn": 14.67,
+   "avg_last7": 29.12,
+   "avg_last15": 26.78,
+   "gp_proxy_total": 528.0
   },
   {
    "id": 3914044,
@@ -4366,22 +4366,6 @@
    "gp_proxy_total": 453.0
   },
   {
-   "id": 2581018,
-   "name": "Kentavious Caldwell-Pope",
-   "pos": "SG",
-   "nba_team": "PHL",
-   "slots": [
-    "SG",
-    "SF"
-   ],
-   "injury": "DAY_TO_DAY",
-   "lineup_slot": "",
-   "avg_fp_espn": 15.76,
-   "avg_last7": 10.17,
-   "avg_last15": 13.83,
-   "gp_proxy_total": 536.0
-  },
-  {
    "id": 4896372,
    "name": "Walter Clayton Jr.",
    "pos": "SG",
@@ -4396,6 +4380,22 @@
    "avg_last7": 9.0,
    "avg_last15": 9.08,
    "gp_proxy_total": 456.5
+  },
+  {
+   "id": 2581018,
+   "name": "Kentavious Caldwell-Pope",
+   "pos": "SG",
+   "nba_team": "PHL",
+   "slots": [
+    "SG",
+    "SF"
+   ],
+   "injury": "DAY_TO_DAY",
+   "lineup_slot": "",
+   "avg_fp_espn": 15.76,
+   "avg_last7": 10.17,
+   "avg_last15": 13.83,
+   "gp_proxy_total": 536.0
   },
   {
    "id": 4845374,
@@ -4476,6 +4476,21 @@
    "gp_proxy_total": 240.0
   },
   {
+   "id": 3133602,
+   "name": "Svi Mykhailiuk",
+   "pos": "SG",
+   "nba_team": "UTA",
+   "slots": [
+    "SG"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 15.77,
+   "avg_last7": 28.0,
+   "avg_last15": 21.64,
+   "gp_proxy_total": 473.0
+  },
+  {
    "id": 4698719,
    "name": "Trevon Brazile",
    "pos": "SF",
@@ -4490,21 +4505,6 @@
    "avg_last7": 0,
    "avg_last15": 0,
    "gp_proxy_total": 427.0
-  },
-  {
-   "id": 3133602,
-   "name": "Svi Mykhailiuk",
-   "pos": "SG",
-   "nba_team": "UTA",
-   "slots": [
-    "SG"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 15.77,
-   "avg_last7": 28.0,
-   "avg_last15": 21.64,
-   "gp_proxy_total": 473.0
   },
   {
    "id": 5144126,
@@ -4569,21 +4569,6 @@
    "gp_proxy_total": 370.5
   },
   {
-   "id": 4997526,
-   "name": "Ousmane Dieng",
-   "pos": "SF",
-   "nba_team": "MIL",
-   "slots": [
-    "SF"
-   ],
-   "injury": "ACTIVE",
-   "lineup_slot": "",
-   "avg_fp_espn": 17.44,
-   "avg_last7": 22.0,
-   "avg_last15": 20.86,
-   "gp_proxy_total": 436.0
-  },
-  {
    "id": 2779,
    "name": "Chris Paul",
    "pos": "PG",
@@ -4597,6 +4582,21 @@
    "avg_last7": 0.0,
    "avg_last15": 0.0,
    "gp_proxy_total": 0.0
+  },
+  {
+   "id": 4997526,
+   "name": "Ousmane Dieng",
+   "pos": "SF",
+   "nba_team": "MIL",
+   "slots": [
+    "SF"
+   ],
+   "injury": "ACTIVE",
+   "lineup_slot": "",
+   "avg_fp_espn": 17.44,
+   "avg_last7": 22.0,
+   "avg_last15": 20.86,
+   "gp_proxy_total": 436.0
   },
   {
    "id": 5106258,
